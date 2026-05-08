@@ -1,0 +1,12 @@
+{
+  "name": "chatraouser-final",
+  "version": "3.0.0",
+  "description": "찾으라우저 - Spotify BrowserView + random music discovery mode",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^31.0.0"
+  }
+}
